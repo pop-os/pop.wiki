@@ -43,7 +43,6 @@ Pop!\_OS relies on the upstream projects like Linux, Debian, and Ubuntu for gene
 Good upstreams are:
 
 * Responsive
-* Not dicks
 * Able to accept differences
 * Willing to explain decisions
 * Compatible with (competing) open source projects when possible
